@@ -1,0 +1,6 @@
+{
+  "name": "Laam — Real-Time Voice Interpreter",
+  "description": "Real-time AI voice interpreter supporting Thai, English, and Japanese with automatic two-way dialogue, local history, and offline PWA support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
